@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Proposal | FutechAi & CMS College Kottayam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            deep: '#1A1A1B',
+                            accent: '#00D4FF',
+                            accentDark: '#00A3C4',
+                            glass: 'rgba(26, 26, 27, 0.8)',
+                            card: 'rgba(255, 255, 255, 0.03)',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "radial-gradient(circle, rgba(0, 212, 255, 0.1) 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #1A1A1B;
+            color: #FFFFFF;
+            background-image: radial-gradient(circle at 50% 50%, #202022 0%, #1A1A1B 100%);
+        }
+        .glass-morphism {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1A1A1B 0%, #002B36 100%);
+        }
+        .nav-active {
+            color: #00D4FF;
+            border-left: 2px solid #00D4FF;
+            padding-left: 1rem;
+        }
+        .accent-glow {
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+        }
+        .grid-overlay {
+            background-size: 30px 30px;
+            background-image: linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+        }
+        .custom-bullet {
+            list-style: none;
+        }
+        .custom-bullet li::before {
+            content: "→";
+            color: #00D4FF;
+            font-weight: bold;
+            display: inline-block; 
+            width: 1.5em;
+            margin-left: -1.5em;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <!-- Grid Background Decoration -->
+    <div class="fixed inset-0 grid-overlay pointer-events-none z-0"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 h-full w-20 lg:w-64 bg-brand-deep/80 backdrop-blur-md border-r border-white/10 z-50 hidden md:flex flex-col p-8">
+        <div class="mb-12">
+            <div class="text-brand-accent font-display font-black text-2xl tracking-tighter">FutechAi</div>
+            <div class="text-[10px] text-gray-500 uppercase tracking-widest mt-1">Proposal Portal</div>
+        </div>
+        
+        <ul class="space-y-6 text-sm font-medium text-gray-400">
+            <li><a href="#hero" class="hover:text-brand-accent transition-colors block">Introduction</a></li>
+            <li><a href="#about" class="hover:text-brand-accent transition-colors block">The Organizations</a></li>
+            <li><a href="#programs" class="hover:text-brand-accent transition-colors block">AI Programs</a></li>
+            <li><a href="#structure" class="hover:text-brand-accent transition-colors block">Methodology</a></li>
+            <li><a href="#commercials" class="hover:text-brand-accent transition-colors block">Investment</a></li>
+            <li><a href="#benefits" class="hover:text-brand-accent transition-colors block">Value Proposition</a></li>
+            <li><a href="#roadmap" class="hover:text-brand-accent transition-colors block">Collaboration Roadmap</a></li>
+            <li><a href="#cta" class="hover:text-brand-accent transition-colors block">Next Steps</a></li>
+        </ul>
+
+        <div class="mt-auto">
+            <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-xs">
+                <p class="text-gray-400">Prepared for</p>
+                <p class="text-white font-bold mt-1">CMS College Kottayam</p>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="md:ml-20 lg:ml-64 relative z-10 min-h-screen">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="relative min-h-[80vh] flex items-center justify-center px-6 lg:px-20 overflow-hidden">
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-accent/10 rounded-full blur-[120px]"></div>
+            <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-600/10 rounded-full blur-[120px]"></div>
+            
+            <div class="max-w-4xl w-full">
+                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-accent/10 border border-brand-accent/20 text-brand-accent text-xs font-bold uppercase tracking-widest mb-6">
+                    <span>Exclusive Strategic Proposal</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-display font-black leading-tight mb-8">
+                    Elevating Global <br/>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-blue-400">AI Excellence</span>
+                </h1>
+                
+                <div class="p-6 glass-morphism max-w-2xl mb-12">
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        Prepared exclusively for the Principal & Management of <span class="text-white font-semibold">CMS College Kottayam</span>. 
+                        A partnership roadmap to integrate world-class AI certification and future-ready training programs.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="#about" class="px-8 py-4 bg-brand-accent text-brand-deep font-bold rounded-lg hover:bg-white transition-all transform hover:-translate-y-1 accent-glow">
+                        Begin Proposal
+                    </a>
+                    <a href="#cta" class="px-8 py-4 bg-white/5 border border-white/20 text-white font-bold rounded-lg hover:bg-white/10 transition-all">
+                        Quick Contact
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Document Content -->
+        <div class="max-w-4xl mx-auto px-6 lg:px-12 pb-24">
+            
+            <!-- Address Section -->
+            <section class="mb-20 glass-morphism p-8 border-l-4 border-l-brand-accent">
+                <div class="grid md:grid-cols-2 gap-8 text-sm">
+                    <div>
+                        <h4 class="text-brand-accent uppercase tracking-widest font-bold mb-4">Recipient</h4>
+                        <p class="text-white font-bold text-lg mb-2">The Principal / Management</p>
+                        <p class="text-gray-400">CMS College Kottayam</p>
+                        <p class="text-gray-400">CMS College Road, Chungam,</p>
+                        <p class="text-gray-400">Kottayam, Kerala – 686001, India</p>
+                    </div>
+                    <div class="md:text-right">
+                        <h4 class="text-brand-accent uppercase tracking-widest font-bold mb-4">Issued By</h4>
+                        <p class="text-white font-bold text-lg mb-2">IOAI & FutechAi</p>
+                        <p class="text-gray-400">Partnerships Division</p>
+                        <p class="text-gray-400">info@ioaiglobal.org</p>
+                        <p class="text-gray-400">info@futechai.org</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Introduction Text -->
+            <section class="mb-24">
+                <h3 class="text-2xl font-bold mb-6 text-brand-accent">Subject: Proposal for Integrating Global AI Certification and Training Programs</h3>
+                <div class="space-y-6 text-gray-300 leading-relaxed text-lg">
+                    <p>Dear Respected Management and Principal,</p>
+                    <p>In an era where Artificial Intelligence is rapidly reshaping the global professional landscape, equipping students with industry-relevant, future-ready skills is of paramount importance. We are honored to present this proposal to <strong>CMS College Kottayam</strong>, a pioneer in academic excellence, on behalf of the Institute of Artificial Intelligence (IOAI) and FutechAi.</p>
+                    <p>Through this strategic collaboration, we aim to bridge the gap between academic learning and advanced technological demands. By integrating our globally accredited AI training programs into your campus ecosystem, we can empower your students and faculty with world-class AI capabilities, certifications, and international exposure.</p>
+                </div>
+            </section>
+
+            <!-- Organizations -->
+            <section id="about" class="mb-32">
+                <div class="flex items-center space-x-4 mb-12">
+                    <div class="h-px flex-1 bg-white/10"></div>
+                    <h2 class="text-xs uppercase tracking-[0.4em] font-black text-brand-accent">01. The Organizations</h2>
+                    <div class="h-px flex-1 bg-white/10"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="glass-morphism p-8 hover:border-brand-accent/50 transition-colors">
+                        <div class="w-12 h-12 bg-brand-accent/20 rounded-lg flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9h18"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">IOAI (Global Council)</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed">
+                            A Global Council setting international standards in AI education. Presence in 60+ countries, CPD Accredited, and UKRLP Registered. Aiming to skill 20M Indians by 2028.
+                        </p>
+                    </div>
+                    <div class="glass-morphism p-8 hover:border-brand-accent/50 transition-colors">
+                        <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">FutechAi (India)</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed">
+                            Official Indian arm of IOAI. Start-up India-registered. Pioneering AI-integrated, job-oriented learning with university credit integration and industry internships.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Programs -->
+            <section id="programs" class="mb-32">
+                <div class="flex items-center space-x-4 mb-12">
+                    <div class="h-px flex-1 bg-white/10"></div>
+                    <h2 class="text-xs uppercase tracking-[0.4em] font-black text-brand-accent">02. AI Training Programs</h2>
+                    <div class="h-px flex-1 bg-white/10"></div>
+                </div>
+
+                <div class="mb-10">
+                    <h3 class="text-2xl font-bold mb-6">Core Certification Tracks</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="flex items-center p-4 bg-white/5 border border-white/5 rounded-xl">
+                            <span class="w-2 h-2 bg-brand-accent rounded-full mr-4"></span>
+                            <span class="text-gray-300">Business Analytics & Data Viz</span>
+                        </div>
+                        <div class="flex items-center p-4 bg-white/5 border border-white/5 rounded-xl">
+                            <span class="w-2 h-2 bg-brand-accent rounded-full mr-4"></span>
+                            <span class="text-gray-300">Power BI with AI</span>
+                        </div>
+                        <div class="flex items-center p-4 bg-white/5 border border-white/5 rounded-xl">
+                            <span class="w-2 h-2 bg-brand-accent rounded-full mr-4"></span>
+                            <span class="text-gray-300">Logistics & Supply Chain AI</span>
+                        </div>
+                        <div class="flex items-center p-4 bg-white/5 border border-white/5 rounded-xl">
+                            <span class="w-2 h-2 bg-brand-accent rounded-full mr-4"></span>
+                            <span class="text-gray-300">Hospital Administration with AI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <h3 class="text-2xl font-bold">Enhanced Academic Focus</h3>
+                    <div class="space-y-4">
+                        <div class="p-6 glass-morphism group hover:bg-brand-accent/5 transition-all">
+                            <h4 class="text-lg font-bold text-brand-accent mb-2">Generative AI for Finance & Commerce</h4>
+                            <p class="text-sm text-gray-400">Tailored for accounting, complex business analysis, automated reporting, and mastering AI-driven productivity tools.</p>
+                        </div>
+                        <div class="p-6 glass-morphism group hover:bg-brand-accent/5 transition-all">
+                            <h4 class="text-lg font-bold text-brand-accent mb-2">Generative AI for Technology & Innovation</h4>
+                            <p class="text-sm text-gray-400">Deep dives into prompt engineering, basic model integration, automation workflows, and specialized AI development tools.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Methodology -->
+            <section id="structure" class="mb-32">
+                <div class="flex items-center space-x-4 mb-12">
+                    <div class="h-px flex-1 bg-white/10"></div>
+                    <h2 class="text-xs uppercase tracking-[0.4em] font-black text-brand-accent">03. Structure & Methodology</h2>
+                    <div class="h-px flex-1 bg-white/10"></div>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="text-center p-6 glass-morphism">
+                        <div class="text-3xl font-black text-brand-accent mb-2">30H</div>
+                        <div class="text-[10px] uppercase tracking-wider text-gray-500">Duration</div>
+                    </div>
+                    <div class="text-center p-6 glass-morphism">
+                        <div class="text-3xl font-black text-brand-accent mb-2">LMS</div>
+                        <div class="text-[10px] uppercase tracking-wider text-gray-500">Access</div>
+                    </div>
+                    <div class="text-center p-6 glass-morphism">
+                        <div class="text-3xl font-black text-brand-accent mb-2">PROJ</div>
+                        <div class="text-[10px] uppercase tracking-wider text-gray-500">Learning</div>
+                    </div>
+                    <div class="text-center p-6 glass-morphism">
+                        <div class="text-3xl font-black text-brand-accent mb-2">24/7</div>
+                        <div class="text-[10px] uppercase tracking-wider text-gray-500">Mentorship</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Commercials -->
+            <section id="commercials" class="mb-32">
+                <div class="p-12 rounded-3xl bg-gradient-to-br from-brand-accent/20 to-blue-600/10 border border-brand-accent/30 relative overflow-hidden text-center">
+                    <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+                    <h2 class="text-sm uppercase tracking-widest font-black text-brand-accent mb-6">Investment Opportunity</h2>
+                    <p class="text-gray-400 mb-4 uppercase text-xs font-bold tracking-widest">Highly Subsidized Student Fee</p>
+                    <div class="text-6xl md:text-8xl font-display font-black text-white mb-6">
+                        ₹2000 <span class="text-2xl text-gray-500">+ GST</span>
+                    </div>
+                    <p class="text-gray-400 max-w-md mx-auto italic">Ensuring maximum accessibility for every student to gain world-class accredited certification.</p>
+                </div>
+            </section>
+
+            <!-- Value Prop -->
+            <section id="benefits" class="mb-32">
+                <div class="flex items-center space-x-4 mb-12">
+                    <div class="h-px flex-1 bg-white/10"></div>
+                    <h2 class="text-xs uppercase tracking-[0.4em] font-black text-brand-accent">04. Value Proposition</h2>
+                    <div class="h-px flex-1 bg-white/10"></div>
+                </div>
+
+                <div class="space-y-12">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-8 flex items-center">
+                            <span class="w-8 h-8 rounded-full bg-brand-accent text-brand-deep flex items-center justify-center text-sm font-black mr-4">S</span>
+                            Benefits for Students
+                        </h3>
+                        <ul class="grid md:grid-cols-2 gap-6 custom-bullet ml-6">
+                            <li class="text-gray-300">Dual Certification: Global (IOAI, UK) & Internship (FutechAi)</li>
+                            <li class="text-gray-300">Lifetime IOAI Student Membership & Network</li>
+                            <li class="text-gray-300">Career Ecosystem with 100+ finishing schools</li>
+                            <li class="text-gray-300">Ongoing industry mentorships and support</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold mb-8 flex items-center">
+                            <span class="w-8 h-8 rounded-full bg-blue-500 text-white flex items-center justify-center text-sm font-black mr-4">C</span>
+                            Benefits for CMS College
+                        </h3>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="p-4 glass-morphism text-sm">
+                                <span class="text-brand-accent font-bold block mb-2">NAAC & IQAC</span>
+                                Full MoU support & documentation for accreditation.
+                            </div>
+                            <div class="p-4 glass-morphism text-sm">
+                                <span class="text-brand-accent font-bold block mb-2">Faculty Development</span>
+                                Free specialized AI training for all faculty members.
+                            </div>
+                            <div class="p-4 glass-morphism text-sm">
+                                <span class="text-brand-accent font-bold block mb-2">Global Visibility</span>
+                                CMS logo displayed on IOAI global digital platforms.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Roadmap -->
+            <section id="roadmap" class="mb-32">
+                <div class="flex items-center space-x-4 mb-12">
+                    <div class="h-px flex-1 bg-white/10"></div>
+                    <h2 class="text-xs uppercase tracking-[0.4em] font-black text-brand-accent">05. Collaboration Roadmap</h2>
+                    <div class="h-px flex-1 bg-white/10"></div>
+                </div>
+
+                <div class="relative space-y-8 before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-brand-accent before:to-transparent">
+                    
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full border border-brand-accent bg-brand-deep text-brand-accent font-bold z-10 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">1</div>
+                        <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-morphism p-4">
+                            <div class="font-bold text-white">Onboarding & Requirements</div>
+                        </div>
+                    </div>
+
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full border border-brand-accent bg-brand-deep text-brand-accent font-bold z-10 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">2</div>
+                        <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-morphism p-4">
+                            <div class="font-bold text-white">MoU Signing & Alignment</div>
+                        </div>
+                    </div>
+
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full border border-brand-accent bg-brand-deep text-brand-accent font-bold z-10 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">3</div>
+                        <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-morphism p-4">
+                            <div class="font-bold text-white">College Listing & Global Visibility</div>
+                        </div>
+                    </div>
+
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full border border-brand-accent bg-brand-deep text-brand-accent font-bold z-10 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">4</div>
+                        <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-morphism p-4">
+                            <div class="font-bold text-white">Orientation & Program Launch</div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- CTA -->
+            <section id="cta" class="pt-20">
+                <div class="glass-morphism p-12 text-center relative overflow-hidden">
+                    <div class="absolute inset-0 bg-brand-accent/5 pointer-events-none"></div>
+                    <h2 class="text-3xl font-display font-black mb-4">Ready to pioneer the AI revolution?</h2>
+                    <p class="text-gray-400 mb-10 max-w-xl mx-auto">Let's build India's next generation of AI-powered Professionals together at CMS College Kottayam.</p>
+                    
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                        <button onclick="window.location.href='mailto:info@futechai.org'" class="w-full md:w-auto px-10 py-4 bg-brand-accent text-brand-deep font-bold rounded-xl hover:scale-105 transition-transform accent-glow">
+                            Approve Proposal
+                        </button>
+                        <button onclick="window.location.href='mailto:info@ioaiglobal.org'" class="w-full md:w-auto px-10 py-4 bg-white/5 border border-white/20 text-white font-bold rounded-xl hover:bg-white/10 transition-all">
+                            Schedule Review
+                        </button>
+                    </div>
+
+                    <div class="mt-12 pt-12 border-t border-white/5 grid md:grid-cols-2 gap-8 text-left text-sm">
+                        <div>
+                            <p class="text-gray-500 uppercase tracking-widest text-[10px] font-bold mb-2">General Inquiries</p>
+                            <p class="text-white">info@ioaiglobal.org</p>
+                            <p class="text-white">info@futechai.org</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-500 uppercase tracking-widest text-[10px] font-bold mb-2">Official Website</p>
+                            <a href="https://futechai.org" target="_blank" class="text-brand-accent hover:underline">www.futechai.org</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script>
+        // Smooth highlighting of navigation links
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                const id = entry.target.getAttribute('id');
+                const navLink = document.querySelector(`nav a[href="#${id}"]`);
+                if (entry.isIntersecting && navLink) {
+                    document.querySelectorAll('nav a').forEach(a => a.classList.remove('nav-active'));
+                    navLink.classList.add('nav-active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section[id]').forEach((section) => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
+
